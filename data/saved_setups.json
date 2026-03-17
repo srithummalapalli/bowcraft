@@ -1,0 +1,15 @@
+[
+  {
+    "name": "Setup 1",
+    "bow_type": "Recurve",
+    "material": "Wood",
+    "draw_force_value": 45,
+    "draw_length_value": 28.0,
+    "arrow_mass_value": 400,
+    "angle_deg": 10,
+    "force_unit": "lbs",
+    "length_unit": "in",
+    "mass_unit": "grains",
+    "drag_coefficient": 0.01
+  }
+]
